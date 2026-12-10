@@ -18,6 +18,10 @@ concurrency:
   group: sync-fork-main
   cancel-in-progress: false
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 1798aa064e24e406f53ad7b19aac9929915b09b5
 jobs:
   sync_latest_from_upstream:
     runs-on: ubuntu-latest

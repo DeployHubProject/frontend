@@ -7,7 +7,7 @@ import { getRelativeTime } from '@/lib/dataTransform'
 
 // --- Material UI Icon Imports ---
 import CloseIcon from '@mui/icons-material/Close'
-import ErrorOutlineIcon from '@mui/icons-material/ErrorOutline'
+import ErrorOutlineIcon from '@mui/icons-material/ErrorOutlined'
 import Inventory2Icon from '@mui/icons-material/Inventory2' // Used for empty state
 
 interface EndpointsModalProps {
@@ -97,7 +97,7 @@ export default function EndpointsModal({ isOpen, onClose, releaseName, releaseVe
             <div className="flex items-start justify-between mb-4">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900" id="modal-title">
-                  Synced Endpoints
+                  Deployment Endpoints
                 </h3>
                 <p className="text-sm text-gray-600 mt-1">
                   Endpoints running {releaseName}:{releaseVersion}
